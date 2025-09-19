@@ -1,0 +1,20 @@
+# Project requirements for Touchless Medical Authentication System
+
+# Core ML and pipeline
+transformers
+peft
+sentencepiece
+
+# Vision
+ultralytics
+opencv-python
+
+# Data
+pandas
+sqlalchemy
+
+# For testing
+pytest
+
+# Tiny model for LoRA finetuning
+transformers[torch]

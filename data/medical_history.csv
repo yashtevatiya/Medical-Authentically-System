@@ -1,0 +1,4 @@
+patient_id,name,history
+1,Alice,"Diabetes, Hypertension"
+2,Bob,Asthma
+3,Charlie,None
